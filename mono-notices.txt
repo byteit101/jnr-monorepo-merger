@@ -1,0 +1,37 @@
+# This repository has been moved
+This repository has been moved and merged as part of the JNR 2026 monorepository reorganization. See the full details at (LINK). But in short:
+
+ * This repository's full history was kept with the same commit hashes and merged into jnr-core under a subfolder.
+ * This repository hosts the original tags and branches.
+ * The merged jnr-core contains the same contents, but with prefixed tags and branch names.
+ * Either clone the new jnr-core repository new, or change your remote origin to jnr-core and pull with `git pull --prune --prune-tags` in order to remove renamed branches and tags.
+ * The last commit here, before this notice was inserted, was tagged in jnr-core as `pre-monorepo-REPONAME`.
+ * File any new issues or pull requets on jnr-core, either on the `legacy-versions` or `main` branches.
+
+See the full details at (LINK).
+
+# Go to the new repository: LINK
+
+------
+
+
+
+
+
+
+
+
+# This repository has been moved
+This repository has been moved as part of the JNR 2026 monorepository reorganization. See the full details at (LINK). But in short:
+
+ * This repository's full history was broken, and was re-written with __different__ commit hashes and merged into jnr-core under a subfolder
+ * This repository hosts the original commits, signatures, tags, and branches.
+ * The merged jnr-core contains the same file contents, but with prefixed tags and branch names.
+ * Clone the new jnr-core repository fresh, it and this repo do not share mergable history.
+ * The last commit here, before this notice was inserted, was tagged in jnr-core as `pre-monorepo-REPONAME`.
+ * File any new issues or pull requets on jnr-core, either on the `legacy-versions` or `main` branches.
+
+See the full details at (LINK).
+
+## Go to the new repository: LINK
+------

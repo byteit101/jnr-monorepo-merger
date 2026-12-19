@@ -1,0 +1,8 @@
+jnr-*
+*.png
+*.dot
+*ruby
+local*
+*.diff
+draft-core
+*.java
